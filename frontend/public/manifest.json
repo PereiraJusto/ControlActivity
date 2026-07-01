@@ -1,0 +1,10 @@
+{
+  "name": "Control Activity",
+  "short_name": "ControlActivity",
+  "description": "Aplicação PWA mobile-first focada em produtividade, rastreamento de hábitos e gamificação",
+  "display": "standalone",
+  "start_url": "/",
+  "theme_color": "#000000",
+  "background_color": "#ffffff",
+  "orientation": "portrait"
+}

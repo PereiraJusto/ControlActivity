@@ -1,0 +1,58 @@
+############################
+# FRONTEND / NODE ECOSYSTEM
+############################
+
+node_modules/
+.next/
+dist/
+out/
+.vercel/
+.swc/
+*.tsbuildinfo
+
+############################
+# PYTHON / BACKEND
+############################
+
+__pycache__/
+*.pyc
+*.pyo
+.venv/
+venv/
+
+############################
+# ENVIRONMENT VARIABLES
+############################
+
+.env
+.env.local
+.env.production
+.env.development
+
+############################
+# LOG FILES
+############################
+
+*.log
+logs/
+
+############################
+# TESTS / COVERAGE
+############################
+
+coverage/
+.pytest_cache/
+
+############################
+# IDE / EDITORS
+############################
+
+.vscode/
+.idea/
+
+############################
+# OPERATING SYSTEM
+############################
+
+.DS_Store
+Thumbs.db
