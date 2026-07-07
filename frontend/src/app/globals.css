@@ -4,12 +4,131 @@
 
 @layer base {
   :root {
+    /* Light Theme - Color Tokens - Primary */
+    --primary: 222.2 47.4% 11.2%;
+    --primary-foreground: 210 40% 98%;
+
+    /* Light Theme - Color Tokens - Secondary */
+    --secondary: 210 40% 96.1%;
+    --secondary-foreground: 222.2 47.4% 11.2%;
+
+    /* Light Theme - Color Tokens - Accent */
+    --accent: 210 40% 96.1%;
+    --accent-foreground: 222.2 47.4% 11.2%;
+
+    /* Light Theme - Color Tokens - Muted */
+    --muted: 210 40% 96.1%;
+    --muted-foreground: 215.4 16.3% 46.9%;
+
+    /* Light Theme - Color Tokens - Destructive */
+    --destructive: 0 84.2% 60.2%;
+    --destructive-foreground: 210 40% 98%;
+
+    /* Light Theme - Color Tokens - Success */
+    --success: 142.1 76.2% 36.3%;
+    --success-foreground: 355.7 100% 97.3%;
+
+    /* Light Theme - Color Tokens - Warning */
+    --warning: 32.6 94.6% 43.9%;
+    --warning-foreground: 210 40% 98%;
+
+    /* Light Theme - Color Tokens - Info */
+    --info: 199.1 89.7% 48%;
+    --info-foreground: 210 40% 98%;
+
+    /* Light Theme - Color Tokens - Background */
     --background: 0 0% 100%;
     --foreground: 222.2 84% 4.9%;
-    --primary: 222.2 47.4% 11.2%;
-    --secondary: 210 40% 96.1%;
+
+    /* Light Theme - Color Tokens - Card */
+    --card: 0 0% 100%;
+    --card-foreground: 222.2 84% 4.9%;
+
+    /* Light Theme - Color Tokens - Border */
     --border: 214.3 31.8% 91.4%;
-    --radius: 0.5rem;
+    --input: 214.3 31.8% 91.4%;
+    --ring: 222.2 84% 4.9%;
+
+    /* Light Theme - Semantic Tokens - Surface */
+    --surface-primary: 0 0% 100%;
+    --surface-secondary: 210 40% 96.1%;
+
+    /* Light Theme - Semantic Tokens - Text */
+    --text-primary: 222.2 84% 4.9%;
+    --text-secondary: 215.4 16.3% 46.9%;
+    --text-tertiary: 214.3 31.8% 91.4%;
+
+    /* Light Theme - Semantic Tokens - Action */
+    --action-primary: 222.2 47.4% 11.2%;
+    --action-secondary: 210 40% 96.1%;
+
+    /* Radius Scale */
+    --radius-sm: 0.25rem;
+    --radius-md: 0.375rem;
+    --radius-lg: 0.5rem;
+    --radius-xl: 0.75rem;
+    --radius-2xl: 1rem;
+    --radius-full: 9999px;
+  }
+
+  .dark {
+    /* Dark Theme - Color Tokens - Primary */
+    --primary: 210 40% 98%;
+    --primary-foreground: 222.2 47.4% 11.2%;
+
+    /* Dark Theme - Color Tokens - Secondary */
+    --secondary: 217.2 32.6% 17.5%;
+    --secondary-foreground: 210 40% 98%;
+
+    /* Dark Theme - Color Tokens - Accent */
+    --accent: 217.2 32.6% 17.5%;
+    --accent-foreground: 210 40% 98%;
+
+    /* Dark Theme - Color Tokens - Muted */
+    --muted: 217.2 32.6% 17.5%;
+    --muted-foreground: 215 20.2% 65.1%;
+
+    /* Dark Theme - Color Tokens - Destructive */
+    --destructive: 0 62.8% 30.6%;
+    --destructive-foreground: 210 40% 98%;
+
+    /* Dark Theme - Color Tokens - Success */
+    --success: 142.1 70.6% 45.3%;
+    --success-foreground: 144.9 80.4% 10%;
+
+    /* Dark Theme - Color Tokens - Warning */
+    --warning: 32.6 94.6% 43.9%;
+    --warning-foreground: 210 40% 98%;
+
+    /* Dark Theme - Color Tokens - Info */
+    --info: 199.1 89.7% 48%;
+    --info-foreground: 210 40% 98%;
+
+    /* Dark Theme - Color Tokens - Background */
+    --background: 222.2 84% 4.9%;
+    --foreground: 210 40% 98%;
+
+    /* Dark Theme - Color Tokens - Card */
+    --card: 222.2 84% 4.9%;
+    --card-foreground: 210 40% 98%;
+
+    /* Dark Theme - Color Tokens - Border */
+    --border: 217.2 32.6% 17.5%;
+    --input: 217.2 32.6% 17.5%;
+    --ring: 212.7 26.8% 83.9%;
+
+    /* Dark Theme - Semantic Tokens - Surface */
+    --surface-primary: 222.2 84% 4.9%;
+    --surface-secondary: 217.2 32.6% 17.5%;
+
+    /* Dark Theme - Semantic Tokens - Text */
+    --text-primary: 210 40% 98%;
+    --text-secondary: 215 20.2% 65.1%;
+    --text-tertiary: 217.2 32.6% 17.5%;
+
+    /* Dark Theme - Semantic Tokens - Action */
+    --action-primary: 210 40% 98%;
+    --action-secondary: 217.2 32.6% 17.5%;
   }
 
   * {
